@@ -1,3 +1,21 @@
 [
-    
+  {
+    "guid": "d604b54d-6b83-4e95-a6b8-b2cc4a8b183a",
+    "name": "VOE Downloader",
+    "description": "Download videos from VOE sources into your Jellyfin library.",
+    "overview": "Add VOE URLs to a download queue and save their videos on the Jellyfin server.",
+    "owner": "XmlmXmlmX",
+    "category": "General",
+    "targetAbi": "10.11.0.0",
+    "versions": [
+      {
+        "version": "0.0.4.0",
+        "changelog": "**Full Changelog**: https://github.com/XmlmXmlmX/jellyfin-plugin-voe-dl/compare/v0.0.3...v0.0.4",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/XmlmXmlmX/jellyfin-plugin-voe-dl/releases/download/v0.0.4/voe-downloader_0.0.4.0.zip",
+        "checksum": "03d92670795e8f4f1fe6c7556fc5abc4",
+        "timestamp": "2026-12-02T19:55:51Z"
+      }
+    ]
+  }
 ]
