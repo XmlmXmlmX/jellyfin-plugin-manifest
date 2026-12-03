@@ -9,6 +9,14 @@
     "targetAbi": "10.11.0.0",
     "versions": [
       {
+        "version": "0.1.1.1",
+        "changelog": "## What's Changed\n\nCommits since `v0.1.1`:\n\n### Features\n- feat: Add mock UI and configuration for plugin testing (5ff8597)\n- feat: Add support for custom download destinations and update related configurations (ce372dc)\n- feat: Enhance tab activation logic to ensure correct tab is displayed on page show (4abd3e6)\n\n### Bug Fixes\n- fix: updates invalid plugin thumbnail image url (d04a89b)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/XmlmXmlmX/jellyfin-plugin-voe-dl/releases/download/v0.1.1.1/voe-downloader_0.1.1.1.zip",
+        "checksum": "b3685fcc35e5a4de088e696686ad017f",
+        "timestamp": "2026-12-03T10:59:11Z"
+      },
+      {
         "version": "0.1.1.0",
         "changelog": "## What's Changed\n\nCommits since `v0.1.0`:\n\n### Features\n- feat: Upgrade to .NET 10 and update related configurations (1059c3e)\n- feat: Set downloads panel as active by default and improve tab visibility handling (bb91cec)",
         "targetAbi": "10.11.0.0",
@@ -33,6 +41,6 @@
         "timestamp": "2026-12-02T19:55:51Z"
       }
     ],
-    "imageUrl": "https://raw.githubusercontent.com/XmlmXmlmX/jellyfin-plugin-voe-dl/main/assets/voe-downloader-gallery.svg"
+    "imageUrl": "https://raw.githubusercontent.com/XmlmXmlmX/jellyfin-plugin-voe-dl/refs/heads/master/assets/voe-downloader-gallery.svg"
   }
 ]
