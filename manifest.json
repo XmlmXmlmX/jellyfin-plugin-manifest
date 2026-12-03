@@ -9,6 +9,14 @@
     "targetAbi": "10.11.0.0",
     "versions": [
       {
+        "version": "1.1.1.2",
+        "changelog": "## What's Changed\n\nCommits since `v0.1.1.1`:\n\n### Bug Fixes\n- fix: fixing buttons (da24f22)\n- fix: Update compatibility information for Jellyfin to version 12 or later (17fccd0)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/XmlmXmlmX/jellyfin-plugin-voe-dl/releases/download/v1.1.1.2/voe-downloader_1.1.1.2.zip",
+        "checksum": "649997f8c4fedb36cb75c28a8af2b114",
+        "timestamp": "2026-12-03T11:26:52Z"
+      },
+      {
         "version": "0.1.1.1",
         "changelog": "## What's Changed\n\nCommits since `v0.1.1`:\n\n### Features\n- feat: Add mock UI and configuration for plugin testing (5ff8597)\n- feat: Add support for custom download destinations and update related configurations (ce372dc)\n- feat: Enhance tab activation logic to ensure correct tab is displayed on page show (4abd3e6)\n\n### Bug Fixes\n- fix: updates invalid plugin thumbnail image url (d04a89b)",
         "targetAbi": "10.11.0.0",
