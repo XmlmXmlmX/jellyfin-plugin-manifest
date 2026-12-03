@@ -9,6 +9,14 @@
     "targetAbi": "10.11.0.0",
     "versions": [
       {
+        "version": "0.1.1.6",
+        "changelog": "## What's Changed\n\nCommits since `v0.1.1.5`:\n\n### Features\n- feat: Add TMDB metadata support with API token and language configuration (b84f27b)\n- feat: Implement bait source filtering to reject known sample videos in VoeSourceResolver (7179677)",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/XmlmXmlmX/jellyfin-plugin-voe-dl/releases/download/v0.1.1.6/voe-downloader_0.1.1.6.zip",
+        "checksum": "a3c271ada42cfe9d289a45fee7288e25",
+        "timestamp": "2026-12-03T13:28:10Z"
+      },
+      {
         "version": "0.1.1.5",
         "changelog": "## What's Changed\n\nCommits since `v0.1.1.4`:\n\n### Features\n- feat: Enhance job handling and referrer support in download services and update README for clarity (5fcf2c5)",
         "targetAbi": "10.11.0.0",
